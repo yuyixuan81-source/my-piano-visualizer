@@ -1,0 +1,8 @@
+{
+  "name": "Cosmic Piano Visualizer",
+  "description": "A 3D particle music visualization of a cosmic star cluster with a virtual piano controlled by hand gestures.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
